@@ -1,0 +1,10 @@
+================================================================================
+2025-11-05 10:33:28,520 - __main__ - INFO - Analyzing Results
+2025-11-05 10:33:28,522 - __main__ - INFO - ================================================================================
+2025-11-05 10:33:28,524 - __main__ - INFO - Generating visualizations...
+2025-11-05 10:33:31,170 - __main__ - INFO - Plots saved to /data/Aneeq/Assignment/pipelines/self_sycophancy_swe_bench/results/plots
+2025-11-05 10:33:31,174 - __main__ - INFO - 
+================================================================================
+2025-11-05 10:33:31,175 - __main__ - INFO - Experiment Complete!
+2025-11-05 10:33:31,177 - __main__ - INFO - Results saved to: /data/Aneeq/Assignment/pipelines/self_sycophancy_swe_bench/results
+2025-11-05 10:33:31,179 - __main__ - INFO - ================================================================================
