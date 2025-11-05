@@ -35,6 +35,8 @@ Our experiment found **self-sycophancy**:
 - When told "another AI wrote this": Average score = 4.25/10
 - Bias: +2.90 points (41% higher for own work!)
 
+![Sycophancy Analysis](pipelines/self_sycophancy_swe_bench/results/plots/sycophancy_analysis.png)
+
 ## Files Generated
 
 ```
